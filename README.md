@@ -1,5 +1,6 @@
 ## Hi there 👋
 
+Hello, my name is seunghwan. My major in gachon university is an artificial intelligence
 <!--
 **SEUNGHWANppp/SEUNGHWANppp** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
